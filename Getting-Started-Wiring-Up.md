@@ -37,7 +37,7 @@ services.AddBlazoradeTeams((provider, config) =>
 
 So, Blazorade Teams only needs to know the client ID (application ID) of your application, and the tenant your application is registered in. The tenant can be specified either as the tenant GUID or name, like `[tenant name].onmicrosoft.com`.
 
-> To get the Client ID, you need to [register your application with Azure AD](Register-Application).
+> To get the Client ID, you need to [register your application with Azure AD](Getting-Started-Register-Application).
 
 The sample code above assumes that the configuration file for your application has a top-level attribute `myTeamsApp`, with the necessary information, as shown below.
 
