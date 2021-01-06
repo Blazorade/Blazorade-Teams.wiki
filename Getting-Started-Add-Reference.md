@@ -10,4 +10,4 @@ Blazorade Teams supports both Blazor Server and Blazor WebAssembly, so you can c
 
 Blazorade Teams is [available on Nuget](https://www.nuget.org/packages/Blazorade.Teams), which would be the simplest way to get it. If you want, you can always include Blazorade Teams as a submodule of your Git repo and use it in that way. You find the source code [here](https://github.com/Blazorade/Blazorade-Teams).
 
-Even though not required by Blazorade Teams, it is recommended to also include the **Blazorade Core** library in your application. It's also [available on Nuget](https://www.nuget.org/packages/Blazorade.Core), so you get it easily included too. To learn more about Blazorade Core, please visit the [library's wiki](https://github.com/Blazorade/Blazorade-Core/wiki).
+Blazorade Teams uses **Blazorade Core** to provide basic functionality. You can also utilize the library in your components by adding the [Nuget package](https://www.nuget.org/packages/Blazorade.Core). To learn more about Blazorade Core, please visit the [library's wiki](https://github.com/Blazorade/Blazorade-Core/wiki).
