@@ -2,8 +2,8 @@
 
 The getting started section is divided into smaller pieces, so that you can pick the content you need.
 
-- [Register Application](Getting-Started-Register-Application) - In most cases, you need to register your application with Azure AD.
 - [Add Reference](Getting-Started-Add-Reference) - Describes different ways to include **Blazorade Teams** in your application.
+- [Register Application](Getting-Started-Register-Application) - In most cases, you need to register your application with Azure AD.
 - [Wiring Up](Getting-Started-Wiring-Up) - Describes the using statements you need and how to configure the necessary services for Blazorade Teams.
 - [Personal Tab](Getting-Started-Personal-Tab) - Describes how you use Blazorade Teams to write a personal tab application.
 - [Channel Tab](Getting-Started-Channel-Tab) - Describes how you use Blazorade Teams to write a channel tab application.
