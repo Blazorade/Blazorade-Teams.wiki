@@ -16,7 +16,7 @@ After you have registered your application, select the **Authentication** sectio
 
 While you are developing the application, you should set the Redirect URI to the local URL of your development environment. That can be something like https://localhost:5001. Note that you should have your application running on HTTPS, and not just HTTP.
 
-> There's a lot of writing about developing Teams application locally, and using ngrok as a reverse proxy to tunnel a public URL to a local URL on your machine, like localhost:5001. However, it seems that you can run your Teams apps locally too without ngrok.
+> There's a lot of writing about developing Teams application locally, and using ngrok as a reverse proxy to tunnel a public URL to a local URL on your machine, like localhost:5001. That does not apply to tab applications, since they are loaded by the Teams client (desktop or web) on your local machine, so you don't need to use ngrok for tab applications. However, if you are developing bots or message extensions, then you need to use ngrok.
 
 Also make sure that you check both **access tokens** and **ID tokens** when configuring the platform, if you wish to have those available in your application.
 
