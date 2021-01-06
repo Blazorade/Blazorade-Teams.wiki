@@ -6,14 +6,14 @@ Blazorade Teams
 Design Principles
 -----------------
 
-The [Design Principles](Design-Principles.md) section outlines the key principles that guide the design of **Blazorade Teams**.
+The [Design Principles](Design-Principles) section outlines the key principles that guide the design of **Blazorade Teams**.
 
 Getting Started
 ---------------
 
-Check out the [Getting Started](Getting-Started.md) section for the best guidance on how to include **Blazorade Teams** in your application.
+Check out the [Getting Started](Getting-Started) section for the best guidance on how to include **Blazorade Teams** in your application.
 
 Building Your First Application
 -------------------------------
 
-Have a look at [this section](Build-Your-First-Application.md) to see how super easy it is to create a Microsoft Teams Tab application as a Blazor application using **Blazorade Teams**.
+Have a look at [this section](Build-Your-First-Application) to see how super easy it is to create a Microsoft Teams Tab application as a Blazor application using **Blazorade Teams**.
