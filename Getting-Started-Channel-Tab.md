@@ -102,6 +102,10 @@ The removing callback, `RemovingAsync`, is called by Blazorade Teams after the u
 
 > Note that the `RemovingAsync` method must be decorated with the `JSInvokable` attribute, because the method is called by Blazorade Teams from JavaScript.
 
+## The Application Page
+
+The page that represents your application is also called the content page. It is very similar to a [personal tab page](Getting-Started-Personal-Tab). The Blazorade Teams demo application contains a tab application intended to be used as a channel tab. Check out the full source code for [the `TabApp` content page](https://github.com/Blazorade/Blazorade-Teams/blob/master/TeamsTabAppServer/Pages/TabApp.razor) and the [`TeamsContextView`](https://github.com/Blazorade/Blazorade-Teams/blob/master/TeamsTabAppServer/Shared/TeamsContextView.razor) used on that page.
+
 ## Next Steps
 
 When you have completed your tab application with the configuration and removal pages, it's time to try it out. You can do this locally on your development machine with the help of the [App Studio application](Getting-Started-Using-App-Studio).
