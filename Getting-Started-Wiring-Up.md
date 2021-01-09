@@ -12,6 +12,14 @@ To have all the types available to you in your application, add the following us
 @using Blazorade.Teams.Model
 ```
 
+If you added a reference to **Blazorade Core** too, add the following using statements to the list above.
+
+``` Razor
+@using Blazorade.Core.Components
+@using Blazorade.Core.Components.Builder
+@using Blazorade.Core.Components.Server
+```
+
 ## Add Blazor Teams Services in Startup
 
 There are a few services that you need to add in order for Blazorade Teams to work properly. You do this as you normally would, in your `Startup` class. If you are building a Blazor WebAssembly application, you would need to add these services in the `Program` class.

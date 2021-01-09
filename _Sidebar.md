@@ -9,3 +9,5 @@
   - [Personal Tab](Getting-Started-Personal-Tab)
   - [Channel Tab](Getting-Started-Channel-Tab)
   - [Using App Studio](Getting-Started-Using-App-Studio)
+- Components
+  - [TeamsApplication](TeamsApplication)
