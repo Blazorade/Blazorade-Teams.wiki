@@ -22,4 +22,4 @@ To do this, log in to the **Microsoft 365 admin portal** for your tenant, and na
 
 ![Teams Admin Center](assets/teams-admin-center-enable-side-loading.png)
 
-Also, make sure that Custom apps are allowed under Teams apps / Permissions policies, and by selecting the policy you want to allow custom apps for.
+Also, make sure that Custom apps are allowed under *Teams apps* / *Permissions policies*, and by selecting the policy you want to allow custom apps for.
