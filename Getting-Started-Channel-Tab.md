@@ -30,11 +30,13 @@ The source code below shows just the structure of the code to keep the code as d
     [JSInvokable]
     public async Task SavingAsync(Dictionary<string, object> data)
     {
+        // Code removed for clarity...
     }
 
     private bool isValid;
     private async Task TabNameChangedAsync(ChangeEventArgs e)
     {
+        // Code removed for clarity...
     }
 }
 <TeamsApplication RequireAuthentication="true">
@@ -70,10 +72,12 @@ The removal page is very similar to the configuration page. The code below is al
     [JSInvokable]
     public async Task RemovingAsync(Dictionary<string, object> data)
     {
+        // Code removed for clarity...
     }
 
     private async Task ValidityChangedAsync(ChangeEventArgs e)
     {
+        // Code removed for clarity...
     }
 }
 <TeamsApplication RequireAuthentication="true">
