@@ -63,7 +63,7 @@ Clear all of the file's content, and add the following.
 
 <TeamsApplication RequireAuthentication="true">
     <ApplicationTemplate Context="ctx">
-        <PersonalTabView Context="@ctx" />
+        <UserInfoView Context="@ctx" />
     </ApplicationTemplate>
 </TeamsApplication>
 ```
@@ -181,6 +181,8 @@ protected async override Task OnParametersSetAsync()
     await base.OnParametersSetAsync();
 }
 ```
+
+That completes the application.
 
 ## Next Steps
 
