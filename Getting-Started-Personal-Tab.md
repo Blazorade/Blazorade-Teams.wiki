@@ -11,6 +11,7 @@ Before continuing with this sample, make sure that you have completed the follow
 - [Add Reference](Getting-Started-Add-Reference) - Using the Nuget package will do for this demonstration.
 - [Register Application](Getting-Started-Register-Application) - This application needs the `User.Read` delegated permission, which is added by default to all applications you register with Azure AD.
 - [Wiring Up](Getting-Started-Wiring-Up) - Use the client ID of the application you registered when configuring your application.
+- [Login Page](Getting-Getting-Started-Login-Page) - If you are using authentication in your application, you need to have a login page that Blazorade Teams uses together with Teams to do interactive login, in case that is needed.
 
 ## Adding the Page and View Components
 
@@ -61,7 +62,7 @@ Clear all of the file's content, and add the following.
 ``` Razor
 @page "/personaltab"
 
-<TeamsApplication RequireAuthentication="true">
+<TeamsApplication RequireScopes="User.Read">
     <ApplicationTemplate Context="ctx">
         <UserInfoView Context="@ctx" />
     </ApplicationTemplate>

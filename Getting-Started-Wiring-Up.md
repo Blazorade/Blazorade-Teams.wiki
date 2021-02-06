@@ -40,10 +40,15 @@ services.AddBlazoradeTeams((provider, config) =>
         .GetSection("myTeamsApp");
     config.ClientId = myTeamsApp.GetValue<string>("clientId");
     config.TenantId = myTeamsApp.GetValue<string>("tenantId");
+
+    config.LoginUrl = "/login";
+    config.DefaultScopes = new string[] { "User.Read", "Mail.Read" }
 });
 ```
 
-So, Blazorade Teams only needs to know the client ID (application ID) of your application, and the tenant your application is registered in. The tenant can be specified either as the tenant GUID or name, like `[tenant name].onmicrosoft.com`.
+`clientId` and `tenantId` represent your application's Azure AD registration. The tenant can be specified either as the tenant GUID or name, like `[tenant name].onmicrosoft.com`.
+
+The login page is used by Blazorade Teams to perform interactive login when needed. For more information on the login page, see [login page](Getting-Started-Login-Page).
 
 > To get the Client ID, you need to [register your application with Azure AD](Getting-Started-Register-Application).
 
