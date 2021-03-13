@@ -33,17 +33,18 @@ services.AddBlazoradeTeams();
 However, if you want to let Blazorade Teams take care of authenticating your users, you would have to add a little bit of configuration. This would allow you to access APIs like Microsoft Graph in your application. So, instead of the line of code above, add this instead.
 
 ``` C#
-services.AddBlazoradeTeams((provider, config) =>
-{
-    var myTeamsApp = provider
-        .GetService<IConfiguration>()
-        .GetSection("myTeamsApp");
-    config.ClientId = myTeamsApp.GetValue<string>("clientId");
-    config.TenantId = myTeamsApp.GetValue<string>("tenantId");
+services.AddBlazoradeTeams()
+    .WithOptions((provider, config) =>
+    {
+        provider
+            .GetService<IConfiguration>()
+            .GetSection("myTeamsApp")
+            .Bind(config)
+            ;
 
-    config.LoginUrl = "/login";
-    config.DefaultScopes = new string[] { "User.Read", "Mail.Read" }
-});
+        config.LoginUrl = "/login";
+        config.DefaultScopes = new string[] { "User.Read", "Mail.Read" }
+    });
 ```
 
 `clientId` and `tenantId` represent your application's Azure AD registration. The tenant can be specified either as the tenant GUID or name, like `[tenant name].onmicrosoft.com`.
