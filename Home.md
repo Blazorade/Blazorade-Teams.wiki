@@ -17,7 +17,7 @@ To give you a better understanding of how easy it is to write Teams applications
 ``` Razor
 @page "/personal"
 
-<TeamsApplication RequireAuthentication="true">
+<TeamsApplication RequireDefaultScopes="true">
     <ApplicationTemplate Context="ctx">
         <h2>Personal Tab For @ctx.AuthResult.IdTokenClaims["name"]</h2>
     </ApplicationTemplate>
