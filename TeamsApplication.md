@@ -21,7 +21,7 @@ Below are a few examples of how you use the `TeamsApplication` component.
 The code below will render a level 2 heading with the name of the user that has been authenticated with Azure AD.
 
 ``` Razor
-<TeamsApplication RequireAuthentication="true">
+<TeamsApplication RequireDefaultScopes="true">
     <ApplicationTemplate Context="ctx">
         <h2>Tab App for @ctx.AuthResult.IdTokenClaims["name"]</h2>
     </ApplicationTemplate>
